@@ -49,7 +49,9 @@ Latent Adversarial Regularization for Offline Preference Optimization. [[Arxiv]]
 See the [Publications](/publications/) tab for the full list.
 
 
-## Internship
+## Industry Experience
+
+• **[Gray Swan](https://www.grayswan.ai/)** *Machine Learning Researcher*, December 2026 – present
 
 • **Meta** *Research Intern*, Summer 2025/2026
 

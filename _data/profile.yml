@@ -3,6 +3,9 @@ secondary_name: ""
 navbar_name: "Enyi Jiang (蒋恩奕) - Hi there!"
 
 positions:
+- name: Machine Learning Researcher @ Gray Swan
+  logo: /assets/images/gray_swan.png
+  url: https://www.grayswan.ai/
 - name: PhD @ UIUC
   logo: /assets/images/uiuc_logo.jpeg  # Logo is optional
 - name: Visiting PhD @ Stanford
@@ -14,8 +17,8 @@ positions:
 
 email: "enyij2@illinois.edu"
 secondary_email: "enyij@stanford.edu"
-cv_link: /assets/files/Enyi_Jiang_CV.pdf?v=5b5111fb23ff
-industry_resume_link: /assets/files/Enyi_Jiang_Industry_Resume.pdf?v=12f31e2aac97
+cv_link: /assets/files/Enyi_Jiang_CV.pdf?v=e6375abc5b2d
+industry_resume_link: /assets/files/Enyi_Jiang_Industry_Resume.pdf?v=967e3ba0ec25
 research_statement_link: /assets/files/Enyi_Jiang_Research_Statement.pdf?v=1c2a37477e86
 teaching_statement_link: /assets/files/Enyi_Jiang_Teaching_Statement.pdf?v=ad47aaa32d72
 gscholar: h6YC9nwAAAAJ  # This is an example, replace it with your own Google Scholar ID
@@ -30,7 +33,7 @@ linkedin: enyi-jiang-16a561171
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I study AI safety and alignment through models’ internal representations, developing ways to detect hidden risks and intervene while preserving useful capabilities.
+    I am a Machine Learning Researcher at <a href="https://www.grayswan.ai/">Gray Swan</a>. I study AI safety and alignment through models’ internal representations, developing ways to detect hidden risks and intervene while preserving useful capabilities.
   </p>
   <p>
     I am a final-year Computer Science Ph.D. candidate at <a href="https://illinois.edu/">UIUC</a>, advised by <a href="https://cs.stanford.edu/~sanmi/index.html">Prof. Sanmi Koyejo</a> and <a href="https://siebelschool.illinois.edu/about/people/faculty/namato">Prof. Nancy Amato</a>, and a visiting researcher at Stanford’s <a href="https://stair.cs.stanford.edu/">Trustworthy AI Research (STAIR) Lab</a>. My broader interests include robustness under distribution shift and applications in climate science and healthcare.
@@ -74,6 +77,11 @@ education:
   date: 2016 - 2020
 
 experience:
+- name: Gray Swan
+  position: Machine Learning Researcher
+  logo: /assets/images/gray_swan.png
+  url: https://www.grayswan.ai/
+  date: December 7, 2026 – present
 - name: Inside AI Safety, Inc.
   logo: /assets/images/inside_ai_safety_mark.svg
   position: Founder
