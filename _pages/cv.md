@@ -29,6 +29,10 @@ redirect_from:
 
 ## Selected Works
 
+Hanwen Zhang, **Enyi Jiang**, Ruike Zhu, Qinan Yu, and Sanmi Koyejo. *REACT: Representational Early Analysis and Control of Chain-of-Thought Trajectories.* ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2610.32113)
+
+**Enyi Jiang** and Wu Sun. *PyroAdapt: Adapting Wildfire Prediction under Spatial Heterogeneity and Temporal Shift.* ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2605.12435)
+
 <p style="font-style: italic; color: #5b6470; border-left: 3px solid #b76e79; padding-left: 0.75em; margin: 0.5em 0 0.4em;">If latent risk can be detected, can we intervene only when necessary?</p>
 
 Chengxiao Wang\*, **Enyi Jiang**\*, Xiaojing Liao, Sanmi Koyejo.

@@ -17,8 +17,8 @@ positions:
 
 email: "enyij2@illinois.edu"
 secondary_email: "enyij@stanford.edu"
-cv_link: /assets/files/Enyi_Jiang_CV.pdf?v=e6375abc5b2d
-industry_resume_link: /assets/files/Enyi_Jiang_Industry_Resume.pdf?v=967e3ba0ec25
+cv_link: /assets/files/Enyi_Jiang_CV.pdf?v=0ce23fda4af5
+industry_resume_link: /assets/files/Enyi_Jiang_Industry_Resume.pdf?v=c13c85fa4f49
 research_statement_link: /assets/files/Enyi_Jiang_Research_Statement.pdf?v=1c2a37477e86
 teaching_statement_link: /assets/files/Enyi_Jiang_Teaching_Statement.pdf?v=ad47aaa32d72
 gscholar: h6YC9nwAAAAJ  # This is an example, replace it with your own Google Scholar ID
@@ -40,6 +40,10 @@ short_bio: >-
   </p>
   <p>
     I am also the founder of <a href="https://insideaisafety.org/">Inside AI Safety, Inc.</a>, an independent nonprofit research organization advancing AI safety from the inside out through representation-level evaluation, robustness, alignment, and intervention. Learn more on our <a href="https://www.linkedin.com/company/inside-ai-safety/">LinkedIn page</a>.
+  </p>
+
+  <p>
+    <a href="https://arxiv.org/abs/2610.32113">REACT</a> and <a href="https://arxiv.org/abs/2605.12435">PyroAdapt</a> were both accepted to the ICLR 2027 main conference.
   </p>
 
 personal_note: >-
