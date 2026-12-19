@@ -33,11 +33,6 @@ Hanwen Zhang, **Enyi Jiang**, Ruike Zhu, Qinan Yu, and Sanmi Koyejo. *REACT: Rep
 
 **Enyi Jiang** and Wu Sun. *PyroAdapt: Adapting Wildfire Prediction under Spatial Heterogeneity and Temporal Shift.* ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2605.12435)
 
-<p style="font-style: italic; color: #5b6470; border-left: 3px solid #b76e79; padding-left: 0.75em; margin: 0.5em 0 0.4em;">If latent risk can be detected, can we intervene only when necessary?</p>
-
-Chengxiao Wang\*, **Enyi Jiang**\*, Xiaojing Liao, Sanmi Koyejo.
-CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment. Accepted to the [Trustworthy AI for Good Workshop at NeurIPS 2026](https://trustworthy-ai-for-good.github.io/). [[Arxiv]](https://arxiv.org/abs/2608.21278)
-
 <p style="font-style: italic; color: #5b6470; border-left: 3px solid #b76e79; padding-left: 0.75em; margin: 1.25em 0 0.4em;">Does safe-looking behavior necessarily imply a safe internal model state?</p>
 
 **Enyi Jiang**\*, Anders Gjølbye\*, Yibo Jacky Zhang, Sanmi Koyejo.
@@ -47,6 +42,13 @@ When Behavioral Safety Evaluation Fails: A Representation-Level Perspective. [[A
 
 **Enyi Jiang**, Yibo Jacky Zhang, Yinglun Xu, Andreas Haupt, Nancy Amato, Sanmi Koyejo. 
 Latent Adversarial Regularization for Offline Preference Optimization. [[Arxiv]](https://arxiv.org/abs/2601.22083) [[Code]](https://github.com/enyijiang/GANPO)
+
+## Workshop Papers
+
+Chengxiao Wang\*, **Enyi Jiang**\*, Xiaojing Liao, Sanmi Koyejo.
+CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment. Accepted to the [Trustworthy AI for Good Workshop at NeurIPS 2026](https://trustworthy-ai-for-good.github.io/). [[Arxiv]](https://arxiv.org/abs/2608.21278)
+
+David Shu Cheung, Jason Vega, Hunar Pasricha, Brian Kim, Milind Kumar Lalwani, **Enyi Jiang**, and Gagandeep Singh. *Mechanistic Interpretability of Adversarial Suffixes Reveals Non-Robust Shortcuts of Safety Monitors.* Mechanistic Interpretability Workshop at ICML 2026 (poster). [OpenReview](https://openreview.net/forum?id=TVIZyK2AEW)
 
 ## Recent Publications
 

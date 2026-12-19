@@ -1,6 +1,7 @@
 ---
 title:          "CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment"
 date:           2026-08-21 00:01:00 +0800
+workshop: true
 selected:       true
 pub:            "Trustworthy AI for Good Workshop @ NeurIPS 2026"
 pub_date:       "2026"
