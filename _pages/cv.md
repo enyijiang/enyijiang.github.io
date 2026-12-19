@@ -24,16 +24,10 @@ redirect_from:
 
 - *REACT: Representational Early Analysis and Control of Chain-of-Thought Trajectories.*<br>
   Hanwen Zhang, **Enyi Jiang**, Ruike Zhu, Qinan Yu, and Sanmi Koyejo. ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2610.32113)
-- *PyroAdapt: Adapting Wildfire Prediction under Spatial Heterogeneity and Temporal Shift.*<br>
-  **Enyi Jiang** and Wu Sun. ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2605.12435)
 - *CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment.*<br>
   Chengxiao Wang\*, **Enyi Jiang**\*, Xiaojing Liao, and Sanmi Koyejo. [Trustworthy AI for Good Workshop at NeurIPS 2026](https://trustworthy-ai-for-good.github.io/). [Paper](https://arxiv.org/abs/2608.21278)
 - *When Behavioral Safety Evaluation Fails: A Representation-Level Perspective.*<br>
   **Enyi Jiang**\*, Anders Gjølbye\*, Yibo Jacky Zhang, and Sanmi Koyejo. Preprint, 2026. [Paper](https://arxiv.org/abs/2606.08044)
-- *Latent Adversarial Regularization for Offline Preference Optimization.*<br>
-  **Enyi Jiang**, Yibo Jacky Zhang, Yinglun Xu, Andreas Haupt, Nancy Amato, and Sanmi Koyejo. Preprint, 2026. [Paper](https://arxiv.org/abs/2601.22083) · [Code](https://github.com/enyijiang/GANPO)
-- *Mechanistic Interpretability of Adversarial Suffixes Reveals Non-Robust Shortcuts of Safety Monitors.*<br>
-  David Shu Cheung, Jason Vega, Hunar Pasricha, Brian Kim, Milind Kumar Lalwani, **Enyi Jiang**, and Gagandeep Singh. Mechanistic Interpretability Workshop at ICML 2026 (poster). [Paper](https://openreview.net/forum?id=TVIZyK2AEW)
 
 \* Equal contribution. [Full publication list](/publications/)
 
