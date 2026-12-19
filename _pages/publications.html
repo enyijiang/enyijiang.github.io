@@ -7,7 +7,7 @@ body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
-{% assign pubs_by_year = site.publications | where_exp: "item", "item.workshop != true" | sort: "date" | reverse | group_by: "pub_date" | sort: "name" | reverse %}
+{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by: "pub_date" | sort: "name" | reverse %}
 
 <h1 class="page-title">Publications</h1>
 
@@ -22,13 +22,6 @@ body_attr: >-
             {% endfor %}
         </div>
         {% endfor %}
-        {% assign workshops = site.publications | where: "workshop", true | sort: "date" | reverse %}
-        <h2 class="pt-4" id="workshop-papers">Workshop Papers</h2>
-        <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
-            {% for item in workshops %}
-                {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
-            {% endfor %}
-        </div>
     </div>
 
     <div class="col-2 d-none d-lg-block">
@@ -36,7 +29,6 @@ body_attr: >-
             {% for year in pubs_by_year %}
             <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
             {% endfor %}
-            <a class="nav-link d-block" href="#workshop-papers">Workshop Papers</a>
         </div>
     </div>
 
