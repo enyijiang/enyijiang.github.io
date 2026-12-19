@@ -22,11 +22,14 @@ redirect_from:
 
 ## Selected Works
 
-- *REACT: Representational Early Analysis and Control of Chain-of-Thought Trajectories.*<br>
+- <span class="research-question d-block mb-1">When should we intervene in a chain-of-thought trajectory to most effectively improve safety?</span>
+  *REACT: Representational Early Analysis and Control of Chain-of-Thought Trajectories.*<br>
   Hanwen Zhang, **Enyi Jiang**, Ruike Zhu, Qinan Yu, and Sanmi Koyejo. ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2610.32113)
-- *CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment.*<br>
+- <span class="research-question d-block mb-1">If latent risk can be detected, can we intervene only when necessary?</span>
+  *CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment.*<br>
   Chengxiao Wang\*, **Enyi Jiang**\*, Xiaojing Liao, and Sanmi Koyejo. [Trustworthy AI for Good Workshop at NeurIPS 2026](https://trustworthy-ai-for-good.github.io/). [Paper](https://arxiv.org/abs/2608.21278)
-- *When Behavioral Safety Evaluation Fails: A Representation-Level Perspective.*<br>
+- <span class="research-question d-block mb-1">Does safe-looking behavior necessarily imply a safe internal model state?</span>
+  *When Behavioral Safety Evaluation Fails: A Representation-Level Perspective.*<br>
   **Enyi Jiang**\*, Anders Gjølbye\*, Yibo Jacky Zhang, and Sanmi Koyejo. Preprint, 2026. [Paper](https://arxiv.org/abs/2606.08044)
 
 \* Equal contribution. [Full publication list](/publications/)
