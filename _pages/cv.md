@@ -24,7 +24,7 @@ redirect_from:
 
 - <span class="research-question d-block mb-1">When should we intervene in a chain-of-thought trajectory to most effectively improve safety?</span>
   *REACT: Representational Early Analysis and Control of Chain-of-Thought Trajectories.*<br>
-  Hanwen Zhang, **Enyi Jiang**, Ruike Zhu, Qinan Yu, and Sanmi Koyejo. ICLR 2027 (accepted). [Paper](https://arxiv.org/abs/2610.32113)
+  Hanwen Zhang, **Enyi Jiang**, Ruike Zhu, Qinan Yu, and Sanmi Koyejo. ICLR 2027. [Paper](https://arxiv.org/abs/2610.32113)
 - <span class="research-question d-block mb-1">If latent risk can be detected, can we intervene only when necessary?</span>
   *CLEAR: Continuous Latent Adapter Routing for Utility-Preserving LLM Safety Alignment.*<br>
   Chengxiao Wang\*, **Enyi Jiang**\*, Xiaojing Liao, and Sanmi Koyejo. [Trustworthy AI for Good Workshop at NeurIPS 2026](https://trustworthy-ai-for-good.github.io/). [Paper](https://arxiv.org/abs/2608.21278)
